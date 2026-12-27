@@ -18,12 +18,24 @@ Vakarėlio žaidimas: dideliame ekrane groja dainos ištrauka, o žaidėjai tele
 
 Nieko papildomai diegti nereikia. Kompiuteriui reikia interneto, nes dainų ištraukos grojamos iš interneto. Juodas langas su tekstu turi likti atidarytas, kol žaidžiate: jį uždarius žaidimas sustoja.
 
-## Taisyklės trumpai
+## Kaip žaisti
 
-- Kiekvienas gauna pradinę dainą su matomais metais. Ji taškų neduoda.
-- Žaidėjai eina paeiliui. Po atskaitos 3, 2, 1 suskamba daina, o einantis žaidėjas per 30 sekundžių telefone pasirenka jai vietą savo juostoje ir patvirtina.
-- Atspėta daina lieka juostoje ir duoda tašką, neatspėta atmetama.
-- Laimi pirmas atspėjęs tiek dainų, koks nustatytas tikslas. Lygiųjų atveju lyderiai žaidžia papildomus ratus.
+Kiekvienas žaidėjas telefone renka savo dainų eilę, surikiuotą pagal metus – nuo seniausios iki naujausios. Pradžioje visi gauna po vieną dainą su matomais metais.
+
+Žaidžiama paeiliui. Kai ateina tavo eilė, per televizorių suskamba daina – be pavadinimo ir be metų. Tikslių metų spėti nereikia. Reikia tik nuspręsti, kur ji tiktų tavo eilėje: ar ji senesnė už tavo dainas, ar naujesnė, ar kažkur tarp jų. Telefone paspaudi tą vietą ir patvirtini. Tam turi 30 sekundžių.
+
+Atspėjai – daina lieka tavo eilėje ir gauni tašką. Neatspėjai – daina dingsta. Tada spėja kitas žaidėjas.
+
+Kuo daugiau dainų surenki, tuo sunkiau: tarpai tarp metų mažėja ir pataikyti reikia vis tiksliau.
+
+Laimi tas, kuris pirmas atspėja sutartą dainų skaičių – jį prieš žaidimą pasirenkate lentoje. Jei tą patį ratą tikslą pasiekia keli žaidėjai, jie žaidžia toliau, kol lieka vienas nugalėtojas.
+
+Dar keli dalykai:
+
+- Jei dainos metai sutampa su jau turimos dainos metais, tinka vieta iš abiejų jos pusių.
+- Jei laikas baigėsi, o vietą buvai pažymėjęs, bet nepatvirtinęs – ji vis tiek įskaitoma kaip tavo spėjimas.
+- Spėti galima ir pačioje lentoje: pele paspauskite vietą ir „Patvirtinti“.
+- Vedėjas lentoje gali pakartoti dainą, pakeisti ją kita, praleisti ėjimą, pašalinti žaidėją arba baigti žaidimą.
 
 ## Jei telefonai neprisijungia
 
